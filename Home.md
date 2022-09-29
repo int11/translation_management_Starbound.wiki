@@ -1,4 +1,4 @@
-# How to translate
+# 번역하는법. Getting Started translate
 https://github.com/int11/Starbound-translation/archive/refs/heads/master.zip
 
 https://github.com/int11/Starbound-translation/releases/latest/download/main.exe
@@ -11,7 +11,7 @@ https://github.com/int11/Starbound-translation/releases/latest/download/main.exe
 
 4. 번역
 
-# 기타 정보
+# 기타 정보. Other Information
 assetfile - korean 폴더가 번역해야할 메인 파일임.  chinese, sb_korpatch_union-master 폴더 번역 필요 X
 
 korean 메인 파일은 같은경로의 chinese 번역파일과 기존 한국어 번역파일인 sb_korpatch_union-master 번역파일을 합친 것.
