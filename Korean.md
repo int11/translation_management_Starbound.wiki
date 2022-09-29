@@ -18,5 +18,7 @@ korean 메인 파일은 같은경로의 chinese 번역파일과 sb_korpatch_unio
 
 때문에 chinese, sb_korpatch_union-master폴더는 필요할때 참고용. 100% 한국어로 번역해야할 파일은 korean 폴더.
 
-sb_korpatch_union-master는 딴분이 관리하시는 번역 프로젝트, 링크 : https://steamcommunity.com/sharedfiles/filedetails/?l=koreana&id=1815801455 
+sb_korpatch_union-master는 딴분이 관리하시는 번역 프로젝트
+
+링크 : https://steamcommunity.com/sharedfiles/filedetails/?l=koreana&id=1815801455 
 
