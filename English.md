@@ -17,3 +17,5 @@ main file is "assetfile - korean" Folder. chinese, sb_korpatch_union-master Flod
 The Korean main file is a combination of the "Chinese" translation file and the "sb_korpatch_union-master" translation file.
 
 so Chinese, sb_korpatch_union-master folder is for reference when if you needed. The file to be translated into 100% Korean is a Korean folder.
+
+sb_korpatch_union-master Link : https://steamcommunity.com/sharedfiles/filedetails/?l=koreana&id=1815801455 
