@@ -1,4 +1,4 @@
-# 다운로드 방법
+# 다운로드/실행 방법
 https://github.com/int11/Starbound-translation/archive/refs/heads/master.zip
 
 https://github.com/int11/Starbound-translation/releases/latest/download/main.exe
