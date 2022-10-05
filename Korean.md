@@ -5,7 +5,8 @@ https://github.com/int11/Starbound-translation/releases/latest/download/main.exe
 
 1. 두개 파일을 받는다.
 
-2. master.zip안에 assetfile 폴더 그리고 main.exe, 한 폴더에 옴긴 후 main.exe 실행.
+2. 아무 폴더에 master.zip를 풀고 main.exe 넣고 실행.
+   assetfile폴더, main.exe 제외 나머지 다 삭제해도 번역하는데 무방합니다.
 
 3. 맨 위 메뉴 File - Original asset Download 클릭 후 스타바운드 폴더를 선택해 원본 파일을 다운받는다. 40초 가량 소요.
 
