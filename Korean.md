@@ -23,6 +23,8 @@ assetfile/chinese, assetfile/sb_korpatch_union-master 폴더 번역 필요 X
 
 assetfile/korean 폴더가 번역해야할 메인 파일임.
 
+github 미사용자 번역기여를 위한 디스코드 : https://discord.gg/shsJjbRH43
+
 sb_korpatch_union-master는 딴 분이 그 동안 번역툴 없이 하신 한국 번역 프로젝트
 
 link : https://steamcommunity.com/sharedfiles/filedetails/?l=koreana&id=1815801455 
