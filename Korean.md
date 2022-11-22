@@ -25,7 +25,7 @@ assetfile/korean 폴더가 번역해야할 메인 파일임.
 
 github 미사용자 번역기여를 위한 디스코드 : https://discord.gg/shsJjbRH43
 
-sb_korpatch_union-master는 딴 분이 그 동안 번역 관리 툴 없이 하신 한국 번역 프로젝트
+sb_korpatch_union-master는 딴 분이 그 동안 번역 관리 툴 없이 하신 한국어 번역 프로젝트
 
 link : https://steamcommunity.com/sharedfiles/filedetails/?l=koreana&id=1815801455 
 
