@@ -12,6 +12,11 @@ https://github.com/int11/Starbound-translation/releases/latest/download/main.exe
 4. 번역
 
 # 기타 정보
+
+프로그램 탐색기에 우클릭으로 "윈도우 탐색기에서 파일/폴더 바로 열기" 가능합니다.
+
+화살표 위 아래 키를 이용해 폴더는 빠르게 생략하고 탐색 가능합니다.
+
 korean 메인 파일은 chinese(중국어) 번역파일과 sb_korpatch_union-master(한국어) 번역파일을 합친 뒤 중복 트랙킹/더미 트랙킹 제거 및 검수 한 것.
 
 assetfile/chinese, assetfile/sb_korpatch_union-master 폴더 번역 필요 X
